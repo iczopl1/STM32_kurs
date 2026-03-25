@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "stm32f103xb.h": "c",
+        "stdlib.h": "c",
+        "usart.h": "c"
+    }
+}
